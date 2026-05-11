@@ -53,7 +53,7 @@
 | Story Points | 5 |
 ---
 
-**US-04 — Visualización de rutina semanal**
+# **US-04 — Visualización de rutina semanal**
 
 **Como **usuario con perfil completo, **quiero **ver mi rutina de ejercicios semanal personalizada, **para **saber qué ejercicios realizar cada día y cómo ejecutarlos correctamente.
 
@@ -68,7 +68,7 @@
 | Story Points | 8 |
 ---
 
-**US-05 — Recomendaciones nutricionales diarias**
+# **US-05 — Recomendaciones nutricionales diarias**
 
 **Como **usuario con perfil completo, **quiero** ver mis recomendaciones alimenticias diarias incluyendo calorías y macronutrientes,** para** planificar mi alimentación de acuerdo con mis objetivos de fitness.
 
