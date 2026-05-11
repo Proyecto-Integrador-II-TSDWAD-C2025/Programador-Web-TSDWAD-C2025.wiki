@@ -6,7 +6,7 @@ Las ceremonias de Scrum son reuniones que permiten organizar el trabajo del equi
 
 **Fecha:** Mayo 2025
 **Duración del sprint:** 2 semanas
-**Equipo:** Andreoli Fernando, Acosta Joana, Fernandez Ariel, 
+**Equipo:** Andreoli Fernando, Acosta Johana, Fernandez Ariel, 
 Nieto Tomas, Rodas Ma. Catalina, Romero Pablo
 
 ---
