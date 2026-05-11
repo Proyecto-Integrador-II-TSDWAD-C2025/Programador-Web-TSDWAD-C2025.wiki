@@ -42,9 +42,9 @@
 
 
 **Criterios de aceptación:**
-- **Dado que** El usuario ha iniciado sesión y accede a la sección 'Mi Perfil
-- **Cuando** Ingresa sus credenciales correctas y presiona 'Iniciar sesión'.
-- **Entonces** El sistema valida las credenciales y redirige al panel principal del usuario en menos de 2 segundos.
+- **Dado que** El usuario ha iniciado sesión y accede a la sección 'Mi Perfil'
+- **Cuando** Modifica uno o más campos de su perfil y presiona 'Guardar cambios'.
+- **Entonces** El sistema persiste los cambios y actualiza las rutinas y el plan nutricional reflejando el nuevo perfil.
 
 | Campo | Detalle |
 |---|---|
