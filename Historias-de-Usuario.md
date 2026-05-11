@@ -53,14 +53,14 @@
 | Story Points | 5 |
 ---
 
-US-04 — Visualización de rutina semanal
+**US-04 — Visualización de rutina semanal**
 
-Como usuario con perfil completo, quiero ver mi rutina de ejercicios semanal personalizada, para saber qué ejercicios realizar cada día y cómo ejecutarlos correctamente.
+**Como **usuario con perfil completo, **quiero **ver mi rutina de ejercicios semanal personalizada, **para **saber qué ejercicios realizar cada día y cómo ejecutarlos correctamente.
 
-Criterios de aceptación:
-Dado que el usuario tiene un perfil completo y navega a la sección "Mi Rutina"
-Cuando accede a la pantalla de rutina
-Entonces el sistema muestra una rutina con al menos 3 días activos, indicando nombre del ejercicio, número de series, repeticiones y día de descanso
+**Criterios de aceptación:**
+**Dado que** el usuario tiene un perfil completo y navega a la sección "Mi Rutina"
+**Cuando** accede a la pantalla de rutina
+**Entonces** el sistema muestra una rutina con al menos 3 días activos, indicando nombre del ejercicio, número de series, repeticiones y día de descanso
 
 | Campo | Detalle |
 |---|---|
@@ -68,14 +68,14 @@ Entonces el sistema muestra una rutina con al menos 3 días activos, indicando n
 | Story Points | 8 |
 ---
 
-US-05 — Recomendaciones nutricionales diarias
+**US-05 — Recomendaciones nutricionales diarias**
 
-Como usuario con perfil completo, quiero ver mis recomendaciones alimenticias diarias incluyendo calorías y macronutrientes, para planificar mi alimentación de acuerdo con mis objetivos de fitness.
+**Como **usuario con perfil completo, **quiero** ver mis recomendaciones alimenticias diarias incluyendo calorías y macronutrientes,** para** planificar mi alimentación de acuerdo con mis objetivos de fitness.
 
-Criterios de aceptación:
-Dado que el usuario tiene un perfil con objetivos definidos y accede a "Mi Plan Nutricional"
-Cuando visualiza su plan nutricional
-Entonces el sistema muestra el total de calorías diarias recomendadas y la distribución en gramos de proteínas, carbohidratos y grasas
+**Criterios de aceptación:**
+**Dado que** el usuario tiene un perfil con objetivos definidos y accede a "Mi Plan Nutricional"
+**Cuando** visualiza su plan nutricional
+**Entonces **el sistema muestra el total de calorías diarias recomendadas y la distribución en gramos de proteínas, carbohidratos y grasas
 
 | Campo | Detalle |
 |---|---|
