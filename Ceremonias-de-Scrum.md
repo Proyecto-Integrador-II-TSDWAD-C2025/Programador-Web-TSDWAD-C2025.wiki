@@ -9,7 +9,7 @@ Las ceremonias de Scrum son reuniones que permiten organizar el trabajo del equi
 
 ---
 
-## Scrum Diario (Daily Scrum)
+## ☀️ Scrum Diario (Daily Scrum)
 **Objetivo:** Sincronización diaria del equipo.  
 **Frecuencia:** Diaria, con una duración máxima de 15 minutos.
 
@@ -20,13 +20,13 @@ Las ceremonias de Scrum son reuniones que permiten organizar el trabajo del equi
 
 ---
 
-## Revisión del Sprint (Sprint Review)
+## ✔️ Revisión del Sprint (Sprint Review)
 **Objetivo:** Mostrar el trabajo desarrollado al final del sprint y recibir feedback.  
 **Frecuencia:** Al final de cada sprint.
 
 ---
 
-## Retrospectiva del Sprint (Sprint Retrospective)
+## 🔁 Retrospectiva del Sprint (Sprint Retrospective)
 **Objetivo:** Reflexionar sobre el proceso del equipo y proponer mejoras.  
 **Frecuencia:** Al final de cada sprint, después del Sprint Review.
 
