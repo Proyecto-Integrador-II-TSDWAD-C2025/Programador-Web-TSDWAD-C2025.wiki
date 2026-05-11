@@ -1,4 +1,4 @@
-# NutriApp 
+# NutriApp 💪🏼
 
 Aplicación web de nutrición y ejercicio físico personalizado.
 
