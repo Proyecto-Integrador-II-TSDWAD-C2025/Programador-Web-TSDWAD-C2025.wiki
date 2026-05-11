@@ -32,7 +32,9 @@ a una base de datos MySQL.
 
 ---
 
-## Equipo
+## Equipo 
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/531204fe-4a8c-439f-bd85-a97bc4bda074" />
+
 
 | Integrante | Rol |
 |---|---|
