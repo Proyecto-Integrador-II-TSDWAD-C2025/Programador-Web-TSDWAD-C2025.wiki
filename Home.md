@@ -30,9 +30,9 @@ a una base de datos MySQL.
 
 | Integrante | Rol |
 |---|---|
-| Andreoli, Fernando | Developer Backend |
-| Acosta, Johana | Developer Frontend |
+| Andreoli, Fernando | Developer|
+| Acosta, Johana | Developer|
 | Fernandez, Ariel | Developer |
-| Nieto, Tomas | Scrum Master |
-| Rodas, Ma. Catalina | Product Owner |
-| Romero, Pablo | Developer |
+| Nieto, Tomas |  Developer |
+| Rodas, Ma. Catalina | Developer |
+| Romero, Pablo | Scrum Master|
