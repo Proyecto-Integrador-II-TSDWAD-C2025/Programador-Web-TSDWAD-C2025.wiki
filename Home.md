@@ -22,12 +22,12 @@ a una base de datos MySQL.
 
 ## Documentación del proyecto
 
-- [https://docs.google.com/document/d/1pIqVw8mqHbHfX4IgXqaju92cVka45WTfTgai_PmWH8Y/edit?usp=sharing]
+- https://docs.google.com/document/d/1pIqVw8mqHbHfX4IgXqaju92cVka45WTfTgai_PmWH8Y/edit?usp=sharing
 
 
 ## Diagrama Entidad Relación
 
-- [https://drive.google.com/file/d/1ieuqsWrpsZRrsfx6png9kv-C7EAfQqVz/view?usp=drive_link]
+- https://drive.google.com/file/d/1ieuqsWrpsZRrsfx6png9kv-C7EAfQqVz/view?usp=drive_link
 
 
 ---
