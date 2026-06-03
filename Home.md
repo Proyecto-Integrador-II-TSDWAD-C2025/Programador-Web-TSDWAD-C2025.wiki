@@ -38,7 +38,7 @@ https://docs.google.com/document/d/1L82cFB8SlACeqOBn0JbftTvBFczMLJtU/edit?usp=sh
 https://docs.google.com/document/d/1Spdb1T8tkv1gkd7QNL53TXPrw91R3xkipuOTQpY6Ahg/edit?usp=sharing
 
 ## ABP- NUTRIAPP
-https://docs.google.com/document/d/1d4F3Im-QOlFH1PW3T-xkmMfk5SDer81P/edit?usp=drive_link&ouid=108849425546175677490&rtpof=true&sd=true
+https://docs.google.com/document/d/1jIU22Wiqpgf6hhqoNvpGA260RNutmLw8VuSBBYxyMhQ/edit?usp=sharing
 
 ## POSTER-NUTRIAPP
 https://drive.google.com/file/d/10-jhkkbEFvTmpj06tHO6d_NDmLjuqblK/view?usp=sharing
