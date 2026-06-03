@@ -20,9 +20,6 @@ a una base de datos MySQL.
 
 ---
 
-## Documentación del proyecto
-
-- https://docs.google.com/document/d/1pIqVw8mqHbHfX4IgXqaju92cVka45WTfTgai_PmWH8Y/edit?usp=sharing
 
 
 ## Diagrama Entidad Relación
