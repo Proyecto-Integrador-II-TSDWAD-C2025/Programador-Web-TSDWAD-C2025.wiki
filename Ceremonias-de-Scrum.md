@@ -218,7 +218,7 @@ Se presentaron las siguientes funcionalidades funcionando:
 - ¿Qué vamos a cambiar en el próximo sprint?
 
 ---
-Sprint 2
+## 📅  Sprint 2
 ### 📅 Daily 1
 
 **Fecha:** 05/05/2025
