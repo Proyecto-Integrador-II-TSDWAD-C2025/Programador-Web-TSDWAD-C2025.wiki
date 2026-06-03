@@ -218,5 +218,29 @@ Se presentaron las siguientes funcionalidades funcionando:
 - ¿Qué vamos a cambiar en el próximo sprint?
 
 ---
+Sprint 2
+### 📅 Daily 1
+
+**Fecha:** 05/05/2025
+**Presentes:** Andreoli, Acosta, Fernandez, Nieto, Rodas, Romero
+
+| Integrante | ¿Qué hice ayer? | ¿Qué hago hoy? | ¿Impedimentos? |
+|---|---|---|---|
+| Andreoli, Fernando | Verificar endpoints del backend con Postman luego de la conexión front-back. | Ninguno |
+| Acosta, Johana | Documentar el proceso de conexión front-back para el informe del sprint. | Ninguno |
+| Fernandez, Ariel |
+Soporte en testing de la conexión y revisión de CORS | Ninguno |
+| Nieto, Tomas | Pruebas de integración básicas entre Angular y Django. | Ninguno |
+| Rodas, Ma. Catalina | Continuar con el diseño responsive de los componentes del frontend.| Ninguno |
+| Romero, Pablo | DER actualizado en draw.io y commiteado en la rama develop. | Ninguno |
+
+# | Decisión
+-- | --
+1 | Se  confirma la conexión exitosa entre Angular (frontend) y Django REST Framework   (backend). Los servicios HTTP de Angular consumen correctamente los endpoints   de la API.
+2 | Las   correcciones del modelo relacional y diagrama de clases 
+
+
+
+
 
 [[Home]]
