@@ -23,7 +23,7 @@ a una base de datos MySQL.
 
 
 ## Diagrama Entidad Relación
-https://drive.google.com/file/d/1ZP_K1ATVp5ZY0f10GcBXQfpJ0VyT0RGS/view?usp=drive_link
+https://drive.google.com/file/d/1fozTgepauEn-_2-Z05iH2wet02WtpR0l/view?usp=sharing
 
 ## Modelo Relacional
 https://drive.google.com/file/d/1sH5X6D3bjyafRMWUr8TvVsH697kvTQCr/view?usp=sharing
