@@ -26,7 +26,7 @@ a una base de datos MySQL.
 https://drive.google.com/file/d/1fozTgepauEn-_2-Z05iH2wet02WtpR0l/view?usp=sharing
 
 ## Modelo Relacional
-https://drive.google.com/file/d/1sH5X6D3bjyafRMWUr8TvVsH697kvTQCr/view?usp=sharing
+https://drive.google.com/file/d/1wzfEEMP0aPtfMEdcvDiwkDgYpeSKu0JQ/view?usp=sharing
 
 ## Diagrama de Clases
 https://drive.google.com/file/d/1AQPDaPoRhYLNa2uqYfol37f4rdINjT15/view?usp=drive_link
