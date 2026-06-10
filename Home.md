@@ -45,7 +45,6 @@ https://drive.google.com/file/d/1TUIPxpJe54FuLtboHHJ6YumWql9F02ZF/view?usp=shari
 
 ## EVIDENCIA VISUAL
 https://drive.google.com/file/d/1ioUsdoDwXy99OGgzbrFYgFEvmcY9j5QV/view?usp=sharing
----
 
 ## Equipo <img width="56" height="56" alt="image" src="https://github.com/user-attachments/assets/531204fe-4a8c-439f-bd85-a97bc4bda074" />
 
