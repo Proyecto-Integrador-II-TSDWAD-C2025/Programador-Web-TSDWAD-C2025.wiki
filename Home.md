@@ -34,16 +34,16 @@ https://drive.google.com/file/d/1AQPDaPoRhYLNa2uqYfol37f4rdINjT15/view?usp=drive
 ## Evidencia 3
 https://docs.google.com/document/d/1L82cFB8SlACeqOBn0JbftTvBFczMLJtU/edit?usp=sharing&ouid=108849425546175677490&rtpof=true&sd=true
 
-## DOCUMENTO TECNICO NUTRIAPP
+## Documento Técnico NUTRIAPP
 https://docs.google.com/document/d/1Spdb1T8tkv1gkd7QNL53TXPrw91R3xkipuOTQpY6Ahg/edit?usp=sharing
 
-## ABP- NUTRIAPP
+## Proyecto ABP- NUTRIAPP
 https://docs.google.com/document/d/1jIU22Wiqpgf6hhqoNvpGA260RNutmLw8VuSBBYxyMhQ/edit?usp=sharing
 
-## POSTER-NUTRIAPP
+## Poster-NUTRIAPP
 https://drive.google.com/file/d/1TUIPxpJe54FuLtboHHJ6YumWql9F02ZF/view?usp=sharing
 
-## EVIDENCIA VISUAL
+## Evidencia Visual
 https://drive.google.com/file/d/1ioUsdoDwXy99OGgzbrFYgFEvmcY9j5QV/view?usp=sharing
 
 ## Equipo <img width="56" height="56" alt="image" src="https://github.com/user-attachments/assets/531204fe-4a8c-439f-bd85-a97bc4bda074" />
