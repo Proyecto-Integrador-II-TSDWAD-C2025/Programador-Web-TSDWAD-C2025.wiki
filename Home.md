@@ -41,7 +41,7 @@ https://docs.google.com/document/d/1Spdb1T8tkv1gkd7QNL53TXPrw91R3xkipuOTQpY6Ahg/
 https://docs.google.com/document/d/1jIU22Wiqpgf6hhqoNvpGA260RNutmLw8VuSBBYxyMhQ/edit?usp=sharing
 
 ## POSTER-NUTRIAPP
-https://drive.google.com/file/d/10-jhkkbEFvTmpj06tHO6d_NDmLjuqblK/view?usp=sharing
+https://drive.google.com/file/d/1TUIPxpJe54FuLtboHHJ6YumWql9F02ZF/view?usp=sharing
 
 ## EVIDENCIA VISUAL
 https://drive.google.com/file/d/1ioUsdoDwXy99OGgzbrFYgFEvmcY9j5QV/view?usp=sharing
